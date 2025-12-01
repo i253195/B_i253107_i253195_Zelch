@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ZELCH/Shipping</title>
+<style>
+    body 
+    {
+      font-family: 'Inter-Bold', Inter, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+</style>
+</head>
+<body>
+<div style="background-color:Black; width:1290px; height:164px; display:flex; align-items:center;">
+  <div style="margin-right:100px;"></div>
+  <h2 style="color:Snow; margin-right:100px;">ZELCH</h2>
+  <div class="search-bar">
+    <input type="text" placeholder="Search" style="width:360px; height:56px; margin-right:60px; border-radius:30px; padding:0 20px;">
+  </div>
+  <button style="width:148px; height:50px; background-color:White; margin-right:40px; border-radius:10px;">Contact us</button>
+  <button style="width:148px; height:50px; background-color:White; margin-right:40px; border-radius:10px;">About us</button>
+  <button style="background-color:White; width:148px; height:50px; margin-right:40px; border-radius:10px;">Sign in</button>
+</div>
+<div style="background-color:white; width:1290px; padding:40px 100px;">
+  <div style="width:45%; float:left;">
+    <h2>Shipping Address</h2>
+    <label>First Name:</label><br>
+    <input type="text" style="width:100%; height:35px; margin-bottom:15px; padding:0 10px;"><br>
+   <label>City:</label><br>
+    <input type="text" style="width:100%; height:35px; margin-bottom:15px; padding:0 10px;"><br>
+    <label>Email:</label><br>
+    <input type="email" style="width:100%; height:35px; margin-bottom:15px; padding:0 10px;"><br>
+    <label>Zip Code:</label><br>
+    <input type="text" style="width:100%; height:35px; margin-bottom:15px; padding:0 10px;"><br>
+    <label>Address Description:</label><br>
+    <textarea style="width:100%; height:80px; margin-bottom:15px; padding:10px;"></textarea><br>
+   <label>Phone No:</label><br>
+    <input type="text" style="width:100%; height:35px; margin-bottom:15px; padding:0 10px;"><br>
+  </div>
+  <div style="width:45%; float:right;">
+    <div style="text-align:center; margin-bottom:30px;">
+      <img src="data:image/svg+xml,%3Csvg width='100' height='120' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='100' height='120' fill='%23dc2626'/%3E%3C/svg%3E" alt="Product">
+      <p><strong>Blood Red Polo</strong></p>
+      <p>$10.99</p>
+    </div>
+    <div style="border-top:1px solid #ddd; padding-top:20px;">
+      <table style="width:100%; margin-bottom:20px;">
+        <tr>
+          <td>Sub-Total</td>
+          <td style="text-align:right;">$21.98</td>
+        </tr>
+        <tr>
+          <td>Tax</td>
+          <td style="text-align:right;">$3.45</td>
+        </tr>
+        <tr>
+          <td>Shipping Cost</td>
+          <td style="text-align:right;">$1.85</td>
+        </tr>
+        <tr>
+          <td><strong>Total</strong></td>
+          <td style="text-align:right;"><strong>$26.97</strong></td>
+        </tr>
+      </table>
+      <div style="margin-bottom:15px;">
+        <button style="width:30%; height:40px; margin-right:5px; background-color:white; border:1px solid #ddd;">💳</button>
+        <button style="width:30%; height:40px; margin-right:5px; background-color:white; border:1px solid #ddd;">PayPal</button>
+        <button style="width:30%; height:40px; background-color:white; border:1px solid #ddd;">Apple Pay</button>
+      </div>
+      <button style="width:100%; height:45px; background-color:black; color:white;">Place Order</button>
+    </div>
+  </div>
+  <div style="clear:both;"></div>
+</div>
+<div style="margin-top:0; color:Snow; background-color:Black; width:1250px; height:200px; display:flex; align-items:flex-start; padding:20px; gap:40px;">
+<div>
+<h1>ZELCH</h1>
+<div style="margin-top:79px;">
+<img src="Icon.png" width="24">
+<img src="Icon(2).png" width="24">
+<img src="Icon(3).png" width="24">
+<img src="Icon(4).png" width="24">
+</div>
+</div>
+<div style="margin-left:349px;">
+<h3>About us</h3>
+<p style="margin:0;">
+            ZELCH is the pulse of customizable<br>
+            streetwear, crafted for the next generation<br>
+            of trendsetters (that's you!). Beyond unique,<br>
+            made-to-order pieces, we drop limited-edition<br>
+            hoodies and apparel designed to keep your<br>
+            look fresh. Join the ZELCH fam and wear your story.
+</p>
+</div>
+<div>
+<h3>Contact us</h3>
+<p style="margin:0;">Terms and Conditions</p>
+<p style="margin:0; margin-top:10px;">Sign In</p>
+</div>
+</div>
+</body>
+</html>
