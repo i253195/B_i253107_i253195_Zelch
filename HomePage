@@ -23,16 +23,16 @@
   <button style="background-color:White; width:148px; height:50px; margin-right:40px; border-radius:10px;" onclick="SignIn()"><h3>Sign in</h3></button>
   <script>
     function Contactus() {
-      console.log("Displaying student information...");
-      window.alert("This webpage displays student records in an HTML table.");
+      console.log("Going to Contact us Page...");
+      window.alert("Going to Contact us Page");
     }
     function Aboutus() {
-      console.log("Displaying lab information...");
-      window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+      console.log("Going to About Page...");
+      window.alert("Going to About page.");
     }
     function SignIn() {
-      console.log("Displaying specific information...");
-      window.alert(" hi Eman Ali");
+      console.log("Going to Sign in page...");
+      window.alert(" Going to Sign in page");
     }
   </script>
 </div>
