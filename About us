@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ZELCH/About Us</title>
+</head>
+<body style="font-family: 'Inter-Bold', Inter, Geneva, Verdana, sans-serif; margin: 0; padding: 0;">
+<div style="background-color:Black; width:1290px; height:164px; display:flex; align-items:center;">
+  <div style="margin-right:100px;"></div>
+  <h2 style="color:Snow; margin-right:100px;">ZELCH</h2>
+  <div class="search-bar">
+    <input type="text" placeholder="Search" class="form-control" style="width:360px; height:56px; margin-right:60px; border-radius:30px;">
+  </div>
+  <button style="width:148px; height:50px; background-color:White; margin-right:40px; border-radius:10px;" onclick="Contactus()"><h3>Contact us</h3></button>
+  <button style="width:148px; height:50px; background-color:White; margin-right:40px; border-radius:10px;" onclick="Aboutus()"><h3>About us</h3></button>
+  <button style="background-color:White; width:148px; height:50px; margin-right:40px; border-radius:10px;" onclick="SignIn()"><h3>Sign in</h3></button>
+  <script>
+    function Contactus() {
+      console.log("Displaying student information...");
+      window.alert("This webpage displays student records in an HTML table.");
+    }
+    function Aboutus() {
+      console.log("Displaying lab information...");
+      window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+    }
+    function SignIn() {
+      console.log("Displaying specific information...");
+      window.alert(" hi Eman Ali");
+    }
+  </script>
+</div>
+<div style="width:1280px; padding:60px 100px; background-color:white;">
+  <div style="margin-bottom:60px;">
+    <h1 style="font-size:48px; margin-bottom:30px;">About Us</h1>
+    <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:20px;">
+      ZELCH is the pulse of customizable streetwear, crafted for the next generation of trendsetters (that's you!). Beyond unique, made-to-order pieces, <br>we drop limited-edition hoodies and apparel designed to keep your look fresh. Join the ZELCH fam and wear your story.
+    </p>
+    <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:20px;">
+      At ZELCH, we're redefining what it means to dress confidently. We're here for the ones who dare to be different, who believe style is personal,<br> and who aren't afraid to wear their imagination. ZELCH — Wear You.
+    </p>
+  </div>
+  <div style="margin-bottom:60px;">
+    <h2 style="font-size:36px; margin-bottom:25px;">Mission & Value's</h2>
+    <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:20px;">
+      At ZELCH, our mission is to redefine streetwear by putting creativity in the hands of the wearer. We empower Gen Z to design and own styles<br> that express their individuality — without breaking the bank.
+    </p>
+    <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:20px;">
+      We believe fashion should be fearless, fun, and forever evolving. Every shirt, every hoodie, every design is made to celebrate personal style,<br> not trends. ZELCH stands for affordable originality and fashion that's yours, not borrowed.
+    </p>
+    <p style="font-size:16px; line-height:1.8; color:#666; font-style:italic; margin-top:30px;">
+      Your style. Your rules. ZELCH streetwear — where customization meets attitude.
+    </p>
+  </div>
+  <div style="margin-bottom:60px;">
+    <h2 style="font-size:36px; margin-bottom:25px;">Achievements and Milestone</h2>
+    <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:15px;">
+      <strong>2021:</strong> Launching our first custom apparel drop — sold out in 48 hours.
+    </p>
+    <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:15px;">
+      <strong>2023:</strong> Crossed 10,000+ custom orders designed by users
+    </p>
+    <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:15px;">
+      <strong>2024:</strong> Launched limited drops and seasonal collections
+    </p>
+    <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:15px;">
+      <strong>2024:</strong> Introduced AI-powered customization tools — turning creativity into fashion.
+    </p>
+    <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:15px;">
+      <strong>2025:</strong> Building a global ZELCH community of 100K+ Gen Z creators
+    </p>
+  </div>
+</div>
+<div style="margin-top:64px; color:Snow; background-color:Black; width:1250px; height:200px; display:flex; align-items:flex-start; padding:20px; gap:40px;">
+<div>
+<h1>ZELCH</h1>
+<div style="margin-top:79px;">
+<img src="Icon.png" width="24">
+<img src="Icon(2).png" width="24">
+<img src="Icon(3).png" width="24">
+<img src="Icon(4).png" width="24">
+</div>
+</div>
+<div style="margin-left:349px;">
+<h3>About us</h3>
+<p style="margin:0;">
+            ZELCH is the pulse of customizable<br>
+            streetwear, crafted for the next generation<br>
+            of trendsetters (that's you!). Beyond unique,<br>
+            made-to-order pieces, we drop limited-edition<br>
+            hoodies and apparel designed to keep your<br>
+            look fresh. Join the ZELCH fam and wear your story.
+</p>
+</div>
+<div>
+<h3>Contact us</h3>
+<p style="margin:0;">Terms and Conditions</p>
+<p style="margin:0; margin-top:10px;">Sign In</p>
+</div>
+</div>
+</body>
+</html>
