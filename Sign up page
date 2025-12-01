@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ZELCH/SignUpPage</title>
+</head>
+<body style="font-family: 'Inter-Bold', Inter, Geneva, Verdana, sans-serif; margin: 0; padding: 0;">
+
+<div style="background-color:Black; width:1290px; height:164px; display:flex; align-items:center;">
+  <div style="margin-right:100px;"></div>
+  <h2 style="color:Snow; margin-right:100px;">ZELCH</h2>
+  <div class="search-bar">
+    <input type="text" placeholder="Search" class="form-control" style="width:360px; height:56px; margin-right:60px; border-radius:30px;">
+  </div>
+  <button style="width:148px; height:50px; background-color:White; margin-right:40px; border-radius:10px;" onclick="Contactus()"><h3>Contact us</h3></button>
+  <button style="width:148px; height:50px; background-color:White; margin-right:40px; border-radius:10px;" onclick="Aboutus()"><h3>About us</h3></button>
+  <button style="background-color:White; width:148px; height:50px; margin-right:40px; border-radius:10px;" onclick="SignIn()"><h3>Sign in</h3></button>
+  <script>
+    function Contactus() {
+      console.log("Displaying student information...");
+      window.alert("This webpage displays student records in an HTML table.");
+    }
+    function Aboutus() {
+      console.log("Displaying lab information...");
+      window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+    }
+    function SignIn() {
+      console.log("Displaying specific information...");
+      window.alert(" hi Eman Ali");
+    }
+  </script>
+</div>
+<div style="width:1280px; height:842px; position:relative;">
+<img src="mult1.png" width="407">
+<img src="mult.png" width="540">
+<img src="mult2.png" width="360">
+<div style="position: absolute; top: 250px; right: 100px; background: white; padding: 30px; border-radius: 10px; width: 320px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+    <h2 style="text-align: center; margin-bottom: 10px;">Sign in<br>Discover New Trends</h2>
+    <p style="text-align: center; color: #666; margin-bottom: 20px; font-size: 14px;">Start your journey with us</p>
+    <label style="display: block; margin-bottom: 5px; color: #666; font-size: 14px;">Username</label>
+    <input type="text" placeholder="Enter your username" style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box;">
+    <label style="display: block; margin-bottom: 5px; color: #666; font-size: 14px;">Password</label>
+    <input type="password" placeholder="Enter your password" style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box;">
+    <button style="width: 100%; padding: 10px; background: black; color: white; border: none; border-radius: 5px; cursor: pointer;">Sign in</button>
+    <div style="display: flex; gap: 10px; margin-top: 15px;">
+    <button style="width: 100%; padding: 10px; background: white; color: black; border: 1px solid #ddd; border-radius: 5px; cursor: pointer;">G</button>
+    <button style="width: 100%; padding: 10px; background: white; color: black; border: 1px solid #ddd; border-radius: 5px; cursor: pointer;">f</button>
+    </div>
+    
+    <div style="text-align: center; margin-top: 15px; font-size: 12px;">
+        <a href="#" style="color: #666; text-decoration: none;">Click here to forgot Password?</a>
+    </div>
+</div>
+</div>
+
+<div style="margin-top:164px; color:Snow; background-color:Black; width:1250px; height:200px; display:flex; align-items:flex-start; padding:20px; gap:40px;">
+<div>
+<h1>ZELCH</h1>
+<div style="margin-top:79px;">
+<img src="Icon.png" width="24">
+<img src="Icon(2).png" width="24">
+<img src="Icon(3).png" width="24">
+<img src="Icon(4).png" width="24">
+</div>
+</div>
+<div style="margin-left:349px;">
+<h3>About us</h3>
+<p style="margin:0;">
+            ZELCH is the pulse of customizable<br>
+            streetwear, crafted for the next generation<br>
+            of trendsetters (that's you!). Beyond unique,<br>
+            made-to-order pieces, we drop limited-edition<br>
+            hoodies and apparel designed to keep your<br>
+            look fresh. Join the ZELCH fam and wear your story.
+</p>
+</div>
+<div>
+<h3>Contact us</h3>
+<p style="margin:0;">Terms and Conditions</p>
+<p style="margin:0; margin-top:10px;">Sign In</p>
+</div>
+</div>
+</body>
+</html>
