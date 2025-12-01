@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ZELCH/My Cart</title>
+<style>
+    body 
+    {
+      font-family: 'Inter-Bold', Inter, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+</style>
+</head>
+<body>
+<div style="background-color:Black; width:1290px; height:164px; display:flex; align-items:center;">
+  <div style="margin-right:100px;"></div>
+  <h2 style="color:Snow; margin-right:100px;">ZELCH</h2>
+  <div class="search-bar">
+    <input type="text" placeholder="Search" style="width:360px; height:56px; margin-right:60px; border-radius:30px; padding:0 20px;">
+  </div>
+  <button style="width:148px; height:50px; background-color:White; margin-right:40px; border-radius:10px;">Contact us</button>
+  <button style="width:148px; height:50px; background-color:White; margin-right:40px; border-radius:10px;">About us</button>
+  <button style="background-color:White; width:148px; height:50px; margin-right:40px; border-radius:10px;">Sign in</button>
+</div>
+<div style="background-color:white; width:1290px; padding:40px 100px; min-height:400px;">
+  <h1 style="margin-bottom:40px;">🛒 My Cart</h1>
+  <div style="width:100%;">
+    <div style="width:50%; float:left; padding-right:40px;">
+      <div style="border:1px solid #ddd; padding:20px; margin-bottom:20px;">
+        <div style="display:flex; align-items:center;">
+          <img src="data:image/svg+xml,%3Csvg width='100' height='120' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='100' height='120' fill='%23dc2626'/%3E%3C/svg%3E" alt="Product" style="width:80px; height:100px; margin-right:20px;">
+           <div style="flex:1;">
+            <h3 style="margin:0 0 5px 0;">Blood Red Polo</h3>
+            <p style="margin:0 0 10px 0;">$10.99</p>
+             <div style="margin-bottom:10px;">
+              <label>Quantity: </label>
+              <select style="padding:5px;">
+                <option>1</option>
+                <option selected>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+              </select>
+            </div>
+            <button style="background-color:black; color:white; padding:8px 20px; border:none;">Remove</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="width:45%; float:right;">
+      <div style="border:1px solid #ddd; padding:25px;">
+        <table style="width:100%; margin-bottom:25px;">
+          <tr>
+            <td style="padding:8px 0;">Sub-Total</td>
+            <td style="text-align:right; padding:8px 0;">$21.98</td>
+          </tr>
+          <tr>
+            <td style="padding:8px 0;">Tax</td>
+            <td style="text-align:right; padding:8px 0;">$3.45</td>
+          </tr>
+          <tr>
+            <td style="padding:8px 0;">Shipping Cost</td>
+            <td style="text-align:right; padding:8px 0;">$1.85</td>
+          </tr>
+          <tr style="border-top:2px solid black;">
+            <td style="padding:15px 0 8px 0;"><strong>Total</strong></td>
+            <td style="text-align:right; padding:15px 0 8px 0;"><strong>$26.97</strong></td>
+          </tr>
+        </table> <div style="margin-bottom:15px;">
+          <button style="width:48%; height:45px; margin-right:4%; background-color:orange; color:black; border:none;">Check-out</button>
+          <button style="width:48%; height:45px; background-color:orange; color:black; border:none;">Wishlist</button>
+        </div>
+        <button style="width:100%; height:45px; background-color:orange; color:black; border:none;">Continue Shopping</button>
+      </div>
+    </div>
+    <div style="clear:both;"></div>
+  </div>
+</div>
+<div style="margin-top:0; color:Snow; background-color:Black; width:1250px; height:200px; display:flex; align-items:flex-start; padding:20px; gap:40px;">
+<div>
+<h1>ZELCH</h1>
+<div style="margin-top:79px;">
+<img src="Icon.png" width="24">
+<img src="Icon(2).png" width="24">
+<img src="Icon(3).png" width="24">
+<img src="Icon(4).png" width="24">
+</div>
+</div>
+<div style="margin-left:349px;">
+<h3>About us</h3>
+<p style="margin:0;">
+            ZELCH is the pulse of customizable<br>
+            streetwear, crafted for the next generation<br>
+            of trendsetters (that's you!). Beyond unique,<br>
+            made-to-order pieces, we drop limited-edition<br>
+            hoodies and apparel designed to keep your<br>
+            look fresh. Join the ZELCH fam and wear your story.
+</p>
+</div>
+<div>
+<h3>Contact us</h3>
+<p style="margin:0;">Terms and Conditions</p>
+<p style="margin:0; margin-top:10px;">Sign In</p>
+</div>
+</div>
+</body>
+</html>
