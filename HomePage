@@ -1,78 +1,98 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html>
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Zelch — Streetwear for Gen Z</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+<title>ZELCH/HomePage</title>
+<style>
+    body 
+    {
+      font-family: 'Inter-Bold', Inter, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+</style>
 </head>
 <body>
-  <header class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="index.html">ZELCH</a>
-      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="nav">
-        <ul class="navbar-nav ms-auto align-items-lg-center">
-          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-          <li class="nav-item">
-            <a class="btn btn-outline-dark ms-2" href="cart.html">Cart <span id="cart-count" class="badge bg-dark">0</span></a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </header>
-
-  <main class="container mt-5">
-    <section class="row align-items-center">
-      <div class="col-lg-6">
-        <h1 class="display-4">Streetwear for the bold.</h1>
-        <p class="lead text-muted">Zelch — sweatshirts, hoodies, polos, and tees crafted for Gen-Z vibes.</p>
-        <a href="products.html" class="btn btn-dark btn-lg">Shop the Drop</a>
-      </div>
-      <div class="col-lg-6 text-center">
-        <img src="images/ai_product_hero.webp" alt="Zelch hero sweatshirt" class="img-fluid rounded" style="max-height:420px;">
-      </div>
-    </section>
-
-    <hr class="my-5">
-
-    <section class="row">
-      <div class="col-12">
-        <h2>Featured styles</h2>
-      </div>
-      <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
-        <article class="card product-card h-100">
-          <img src="images/ai_product_001.webp" class="card-img-top" alt="Pastel lilac hoodie">
-          <div class="card-body d-flex flex-column">
-            <h3 class="h6 card-title">Pastel Lilac Hoodie</h3>
-            <p class="text-muted mb-2">Cozy oversized hoodie • Unisex</p>
-            <div class="mt-auto d-flex justify-content-between align-items-center">
-              <span class="fw-bold">$48</span>
-              <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="p001" data-name="Pastel Lilac Hoodie" data-price="48">Add</button>
-            </div>
-          </div>
-        </article>
-      </div>
-      <!-- Repeat product cards as needed -->
-    </section>
-  </main>
-
-  <footer class="bg-light py-4 mt-5">
-    <div class="container d-flex justify-content-between">
-      <small>&copy; 2025 Zelch</small>
-      <small class="ai-disclaimer">All product images are AI-generated using Gemini. See our <a href="about.html">About</a>.</small>
-    </div>
-  </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="js/cart.js"></script>
+<div style="background-color:Black; width:1290px; height:164px; display:flex; align-items:center;">
+  <div style="margin-right:100px;"></div>
+  <h2 style="color:Snow; margin-right:100px;">ZELCH</h2>
+  <div class="search-bar">
+    <input type="text" placeholder="Search" class="form-control" style="width:360px; height:56px; margin-right:60px; border-radius:30px;">
+  </div>
+  <button style="width:148px; height:50px; background-color:White; margin-right:40px; border-radius:10px;" onclick="Contactus()"><h3>Contact us</h3></button>
+  <button style="width:148px; height:50px; background-color:White; margin-right:40px; border-radius:10px;" onclick="Aboutus()"><h3>About us</h3></button>
+  <button style="background-color:White; width:148px; height:50px; margin-right:40px; border-radius:10px;" onclick="SignIn()"><h3>Sign in</h3></button>
   <script>
-    // place to log homepage load
-    console.log("Homepage loaded");
+    function Contactus() {
+      console.log("Displaying student information...");
+      window.alert("This webpage displays student records in an HTML table.");
+    }
+    function Aboutus() {
+      console.log("Displaying lab information...");
+      window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+    }
+    function SignIn() {
+      console.log("Displaying specific information...");
+      window.alert(" hi Eman Ali");
+    }
   </script>
+</div>
+<div style="margin-left:68px;">
+<h1>ZELCH</h1>
+<div>Your Style,Your Rules</div>
+<div style="margin-top:40px;">
+<button style="background-color:Black; color:Snow; width:123px; height:76px; border-radius:10px;" onclick="Shop()">Shop</button>
+<script>
+  function Shop() {
+    console.log("Displaying student information...");
+    window.alert("This webpage displays student records in an HTML table.");
+  }
+</script>
+</div>
+<div style="margin-top:40px;"></div>
+<div style="margin-left:40px;"></div>
+<img src="blueSS.png" alt="Lapis Blue" usemap="#blueSS" width="219" height="300" style="margin-left:40px;">
+<map name="blueSS">
+<area shape="default" alt="Lapis Blue" href="blueSS.htm">
+</map>
+<img src="bluepolo.png" alt="Ocean Blue" usemap="#bluepolo" width="219" height="300" style="margin-left:40px;">
+<map name="bluepolo">
+<area shape="default" alt="Ocean Blue" href="bluepolo.htm">
+</map>
+<img src="Redhood.png" alt="Blood Red" usemap="#redhood" width="219" height="300" style="margin-left:40px;">
+<map name="redhood">
+<area shape="default" alt="Blood Red" href="redhood.htm">
+</map>
+<img src="redtshirt.png" alt="Red T's" usemap="#redt" width="219" height="300" style="margin-left:40px;">
+<map name="redt">
+<area shape="default" alt="Red T's" href="redt.htm">
+</map>
+</div>
+<div style="margin-top:164px; color:Snow; background-color:Black; width:1250px; height:200px; display:flex; align-items:flex-start; padding:20px; gap:40px;">
+<div>
+<h1>ZELCH</h1>
+<div style="margin-top:79px;">
+<img src="Icon.png" width="24">
+<img src="Icon(2).png" width="24">
+<img src="Icon(3).png" width="24">
+<img src="Icon(4).png" width="24">
+</div>
+</div>
+<div style="margin-left:349px;">
+<h3>About us</h3>
+<p style="margin:0;">
+            ZELCH is the pulse of customizable<br>
+            streetwear, crafted for the next generation<br>
+            of trendsetters (that's you!). Beyond unique,<br>
+            made-to-order pieces, we drop limited-edition<br>
+            hoodies and apparel designed to keep your<br>
+            look fresh. Join the ZELCH fam and wear your story.
+</p>
+</div>
+<div>
+<h3>Contact us</h3>
+<p style="margin:0;">Terms and Conditions</p>
+<p style="margin:0; margin-top:10px;">Sign In</p>
+</div>
+</div>
 </body>
 </html>
